@@ -4,7 +4,7 @@
 
 This folder is the source of a personal website planned in `Site.md`. The user wants a distinctive design, interactive physics HTML players, and GitHub Pages hosting. **The user explicitly requested a template preview and confirmation before proceeding with the full site.**
 
-Current stage: **v3 approved; detailed static website implemented and packaged locally.** On 12 December 2026, the user accepted v3 “for now,” requested deletion of other previews, and authorized detailed implementation. The approved identity is “A Curious Mind — notes by Ankan Man.” The light personal homepage and separate physics/art/geek pages are retained. No additional design approval is required for routine work within that direction. The destination repository is now confirmed as `AnkanMan/My-site` (private, branch `main`). The user explicitly authorized upload and publication; the publishing attempt is in progress. Do not claim a live deployment until verified.
+Current stage: **v3 approved; detailed static website implemented and packaged locally.** On 12 December 2026, the user accepted v3 “for now,” requested deletion of other previews, and authorized detailed implementation. The approved identity is “A Curious Mind — notes by Ankan Man.” The light personal homepage and separate physics/art/geek pages are retained. No additional design approval is required for routine work within that direction. The destination repository is now confirmed as `AnkanMan/My-site` (private, branch `main`). The user explicitly authorized upload and publication. All required files are now uploaded and hash-verified on `main`. Publication is awaiting GitHub Pages configuration: the remote site builds successfully but Configure Pages returns Not Found. Do not claim a live deployment until verified.
 
 Current entry points: `index.html` (homepage), `README.md` (editing/hosting guide), `content/collections.js` (art/poems/projects), `scripts/build_site.py` (validated deployment payload). `_site/` and `_site.zip` are generated output. `preview/` contains only current v3 browser screenshots.
 
@@ -217,3 +217,15 @@ Awaiting user review of the personal direction and provisional identity. No GitH
 - Repository visibility is preserved. Publishing a website is authorized; making all repository source/history public is not assumed.
 - The connected GitHub tools support content/commit writes and workflow status reads, but provide no Pages-settings or repository-administration write tool. No local GitHub token/CLI/credential helper is available as an alternate configuration path.
 - Intended Pages URL, subject to successful deployment: `https://ankanman.github.io/My-site/`. A follow-up entry will record the verified upload and publishing result.
+
+
+### Upload verified; Pages setup currently pending
+
+- Uploaded 31 required files in commit `e3df289867fbe8ae9f84184a080cfe205d78c7e5` on `main`, preserving the initial commit as parent. Expected-head checking was used for the normal branch update.
+- Verified every uploaded blob SHA against its local Git blob hash and verified the complete remote tree.
+- First workflow run `49000150673` passed the site build and validation but failed Configure Pages with insufficient Pages-read access in the build job.
+- Corrected the workflow by granting only `pages: read` to the build job (deployment retains its existing `pages: write`/OIDC permissions), in commit `3b95a1a835bdd59f9f844da399c5c51ed2c1aec4`.
+- Workflow run `49000234499` built all five pages and twelve players successfully, then failed Configure Pages with `Not Found`. Deployment was skipped.
+- Asked the user to select GitHub Actions in the repository's Pages settings, because the connector has no Pages-administration write operation. The user replied “GitHub Actions selected.” Retried the failed workflow jobs; build again passed and Configure Pages still returned Not Found. Requested the exact settings-page message to determine the remaining account/configuration requirement.
+- The repository remains private on the latest metadata read. It has not been made public by the assistant. Do not infer a plan change or repository-visibility authorization.
+- Website source and deployment workflow are uploaded; a published site has not yet been verified. The expected standard URL remains `https://ankanman.github.io/My-site/` once GitHub successfully deploys it.
