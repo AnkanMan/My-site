@@ -4,7 +4,7 @@
 
 This folder is the source of a personal website planned in `Site.md`. The user wants a distinctive design, interactive physics HTML players, and GitHub Pages hosting. **The user explicitly requested a template preview and confirmation before proceeding with the full site.**
 
-Current stage: **v3 approved; detailed static website implemented and packaged locally.** On 12 December 2026, the user accepted v3 “for now,” requested deletion of other previews, and authorized detailed implementation. The approved identity is “A Curious Mind — notes by Ankan Man.” The light personal homepage and separate physics/art/geek pages are retained. No additional design approval is required for routine work within that direction. The destination repository is now confirmed as `AnkanMan/My-site` (private, branch `main`). The user explicitly authorized upload and publication. All required files are now uploaded and hash-verified on `main`. Publication is awaiting GitHub Pages configuration: the remote site builds successfully but Configure Pages returns Not Found. Do not claim a live deployment until verified.
+Current stage: **v3 approved; detailed static website implemented and packaged locally.** On 12 December 2026, the user accepted v3 “for now,” requested deletion of other previews, and authorized detailed implementation. The approved identity is “A Curious Mind — notes by Ankan Man.” The light personal homepage and separate physics/art/geek pages are retained. No additional design approval is required for routine work within that direction. The destination repository is now confirmed as `AnkanMan/My-site` (now public, branch `main`; the user changed visibility). The user explicitly authorized upload and publication. All required files are now uploaded and hash-verified on `main`. Publication is awaiting GitHub Pages configuration: the remote site builds successfully but Configure Pages returns Not Found. Do not claim a live deployment until verified.
 
 Current entry points: `index.html` (homepage), `README.md` (editing/hosting guide), `content/collections.js` (art/poems/projects), `scripts/build_site.py` (validated deployment payload). `_site/` and `_site.zip` are generated output. `preview/` contains only current v3 browser screenshots.
 
@@ -229,3 +229,11 @@ Awaiting user review of the personal direction and provisional identity. No GitH
 - Asked the user to select GitHub Actions in the repository's Pages settings, because the connector has no Pages-administration write operation. The user replied “GitHub Actions selected.” Retried the failed workflow jobs; build again passed and Configure Pages still returned Not Found. Requested the exact settings-page message to determine the remaining account/configuration requirement.
 - The repository remains private on the latest metadata read. It has not been made public by the assistant. Do not infer a plan change or repository-visibility authorization.
 - Website source and deployment workflow are uploaded; a published site has not yet been verified. The expected standard URL remains `https://ankanman.github.io/My-site/` once GitHub successfully deploys it.
+
+
+### Repository made public by the user; deployment retried
+
+- The user replied “I made it public. try again.” Confirmed public visibility through GitHub repository metadata.
+- Retried failed jobs in workflow `49000234499` (attempt 3). The build and all link checks passed again; Configure Pages still returned Not Found (job `150716793308`).
+- Asked the user to reselect GitHub Actions in Pages settings after the visibility change and verify that the selection persists after refreshing. No site files need changing for this repository setting.
+- The assistant did not change repository visibility. Publication remains unverified at this point; a later entry will supersede this status after deployment succeeds.
