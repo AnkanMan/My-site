@@ -122,6 +122,7 @@ Edit `projects` in `content/collections.js`. Categories are `codes`, `apps`, and
 
 Current selections were verified against public repository READMEs on 12 December 2026:
 
+- [ASCENT](https://github.com/AnkanMan/ASCENT_T2), a Kotlin self-development app based on the app credited to Tirthankar Mandal in its README
 - [Physics I can see](https://github.com/AnkanMan/Physics-I-can-see)
 - [Tic-tac-toe](https://github.com/AnkanMan/TIC-TAC-TOE/blob/master/README.md), described there as the author’s first project
 - [Basic salary prediction](https://github.com/AnkanMan/Basic-Salary-Prediction/blob/main/README.md), a simple linear-regression learning project
