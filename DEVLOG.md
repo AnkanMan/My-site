@@ -264,3 +264,10 @@ Awaiting user review of the personal direction and provisional identity. No GitH
 - Verified the live Geeky Me page shows four projects overall and two under Codes; ASCENT search, repository link, attribution, and desktop/mobile layout passed with no JavaScript errors.
 - Refreshed only the three `preview/v3-geek-*` images. Updated this log and the README project list locally and on GitHub.
 - Live page: https://ankanman.github.io/My-site/geek.html .
+
+## 2026-12-12 — ASCENT moved to Apps
+
+- User corrected the category: ASCENT belongs in Apps, not Codes.
+- Changed only ASCENT's category in `content/collections.js` to `apps`; preserved its title, source link, description, and attribution.
+- Rebuilt the local deployment payload and ZIP. Published commit `737d9672256b5221a68c26226fe94a5fd93dd803` successfully through workflow https://github.com/AnkanMan/My-site/actions/runs/49002094143.
+- Verified the live collection file places ASCENT in Apps and no longer in Codes. This supersedes the preceding entry's category and count: Apps now has ASCENT and Tic-tac-toe; Codes has Physics I can see.
