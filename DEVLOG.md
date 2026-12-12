@@ -252,3 +252,15 @@ Awaiting user review of the personal direction and provisional identity. No GitH
 - Refreshed only the retained `preview/v3-*` images from the live site. Original scientific files remain unchanged.
 - Updated the current status and README locally and in GitHub to replace the pending-publication status with the verified live URL.
 - Future website source changes pushed to `main` trigger the existing workflow. Continue editing `content/collections.js` for paintings, poetry, and project selections; the artistic collections currently await the user's own works.
+
+
+## 2026-12-12 — ASCENT added to Geeky Me / Codes
+
+- User requested adding the ASCENT repository to the Codes collection.
+- Verified public repository `AnkanMan/ASCENT_T2`, its Kotlin language metadata, and its README. The README describes a self-development app based on an app by Tirthankar Mandal.
+- Added ASCENT to `content/collections.js` under `category: 'codes'`, with its repository link, Kotlin/self-development tags, and the base-app attribution. No unverified app-download or hosted-demo link was added.
+- Rebuilt and validated `_site/` and `_site.zip`.
+- Uploaded the change in commit `120e3226ead160b51816333d32ee6bc04e6304a0` and published successfully through workflow https://github.com/AnkanMan/My-site/actions/runs/49001822208.
+- Verified the live Geeky Me page shows four projects overall and two under Codes; ASCENT search, repository link, attribution, and desktop/mobile layout passed with no JavaScript errors.
+- Refreshed only the three `preview/v3-geek-*` images. Updated this log and the README project list locally and on GitHub.
+- Live page: https://ankanman.github.io/My-site/geek.html .
