@@ -4,7 +4,7 @@
 
 This folder is the source of a personal website planned in `Site.md`. The user wants a distinctive design, interactive physics HTML players, and GitHub Pages hosting. **The user explicitly requested a template preview and confirmation before proceeding with the full site.**
 
-Current stage: **v3 approved; detailed static website implemented and packaged locally.** On 12 December 2026, the user accepted v3 “for now,” requested deletion of other previews, and authorized detailed implementation. The approved identity is “A Curious Mind — notes by Ankan Man.” The light personal homepage and separate physics/art/geek pages are retained. No additional design approval is required for routine work within that direction. The destination repository is now confirmed as `AnkanMan/My-site` (now public, branch `main`; the user changed visibility). The user explicitly authorized upload and publication. All required files are now uploaded and hash-verified on `main`. Publication is awaiting GitHub Pages configuration: the remote site builds successfully but Configure Pages returns Not Found. Do not claim a live deployment until verified.
+Current stage: **v3 approved, uploaded, and successfully published on GitHub Pages.** Live website: https://ankanman.github.io/My-site/ . Repository: https://github.com/AnkanMan/My-site (public, branch `main`; the user made it public). The personal notebook homepage, separate physics/art/geek pages, and all twelve live physics players are deployed and verified. Publishing was explicitly authorized, and the user enabled GitHub Actions as the Pages source. No further setup is required to visit the site.
 
 Current entry points: `index.html` (homepage), `README.md` (editing/hosting guide), `content/collections.js` (art/poems/projects), `scripts/build_site.py` (validated deployment payload). `_site/` and `_site.zip` are generated output. `preview/` contains only current v3 browser screenshots.
 
@@ -237,3 +237,18 @@ Awaiting user review of the personal direction and provisional identity. No GitH
 - Retried failed jobs in workflow `49000234499` (attempt 3). The build and all link checks passed again; Configure Pages still returned Not Found (job `150716793308`).
 - Asked the user to reselect GitHub Actions in Pages settings after the visibility change and verify that the selection persists after refreshing. No site files need changing for this repository setting.
 - The assistant did not change repository visibility. Publication remains unverified at this point; a later entry will supersede this status after deployment succeeds.
+
+
+## 2026-12-12 — GitHub Pages published and verified
+
+- The user completed Pages settings and asked to check. Retried failed workflow jobs after that confirmation.
+- **Successful deployment:** https://ankanman.github.io/My-site/ . GitHub's deployment job reported success and returned this URL.
+- Workflow: https://github.com/AnkanMan/My-site/actions/runs/49000234499 , attempt 4. Build job `150718926084` and deployment job `150718985075` both completed successfully.
+- Deployed runtime commit: `3b95a1a835bdd59f9f844da399c5c51ed2c1aec4`. Later bookkeeping-only commits use `[skip ci]` because they do not change website assets.
+- Verified all 24 public runtime files with HTTP requests and SHA-256 comparison against `_site/`: five site pages, six assets, collection data, and all twelve physics HTML players match byte-for-byte.
+- `.nojekyll` is not served from the Pages Actions artifact because the artifact uploader excludes hidden files. It is not a runtime dependency and is not required for this custom-workflow deployment.
+- Ran headless Chrome against the live HTTPS site: navigation, single page headings, 1440/390/320px layouts, homepage reduced motion/pause, all twelve physics iframes, category/search controls, deep links, Escape/focus restoration, and iframe unloading passed.
+- Also verified the live art empty states, readers with browser-only temporary fixtures, project categories/search, and nested missing-page recovery. No uncaught JavaScript exceptions were observed. Test fixtures were never saved to source or screenshots.
+- Refreshed only the retained `preview/v3-*` images from the live site. Original scientific files remain unchanged.
+- Updated the current status and README locally and in GitHub to replace the pending-publication status with the verified live URL.
+- Future website source changes pushed to `main` trigger the existing workflow. Continue editing `content/collections.js` for paintings, poetry, and project selections; the artistic collections currently await the user's own works.
