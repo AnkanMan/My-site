@@ -1,0 +1,9 @@
+# Generated deploy payload and local browser/tool state
+_site/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+_site.zip
