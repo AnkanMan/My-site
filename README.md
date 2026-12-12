@@ -66,7 +66,7 @@ You do not need to upload the large research notebooks or MP4s for hosting. In *
 
 The workflow follows [GitHub’s custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages). Relative asset and player paths support both username sites and repository subpaths. A custom domain can be configured later after choosing the destination.
 
-This environment’s `.git/` contains no repository metadata. Uploads use the connected GitHub tools rather than a local Git checkout. Repository files are maintained on `main`; the workflow publishes only `_site/`. Enable **Settings → Pages → Source: GitHub Actions** for this workflow. The repository is private; private-repository Pages requires an eligible GitHub plan.
+This environment’s `.git/` contains no repository metadata. Uploads use the connected GitHub tools rather than a local Git checkout. Repository files are maintained on `main`; the workflow publishes only `_site/`. Enable **Settings → Pages → Source: GitHub Actions** for this workflow. The repository was made public by the owner on 12 December 2026. Pages must be enabled with GitHub Actions as the publishing source.
 
 ## Update personal content
 
