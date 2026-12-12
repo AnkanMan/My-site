@@ -13,6 +13,13 @@ window.SITE_COLLECTIONS = {
   ],
   projects: [
     {
+      title: 'ASCENT', category: 'codes', kind: 'Self-development app',
+      description: 'A Kotlin self-development app with a different set of features built on an existing base app.',
+      note: 'Based on the app by Tirthankar Mandal, as credited in the repository.',
+      source: 'https://github.com/AnkanMan/ASCENT_T2',
+      tags: ['Kotlin', 'Self-development']
+    },
+    {
       title: 'Physics I can see', category: 'codes', kind: 'Simulation notebooks',
       description: 'Particle dynamics, collective motion, and stochastic models, with Python notebooks and interactive browser players.',
       note: 'The experiments behind this website.',
