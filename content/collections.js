@@ -13,7 +13,7 @@ window.SITE_COLLECTIONS = {
   ],
   projects: [
     {
-      title: 'ASCENT', category: 'codes', kind: 'Self-development app',
+      title: 'ASCENT', category: 'apps', kind: 'Self-development app',
       description: 'A Kotlin self-development app with a different set of features built on an existing base app.',
       note: 'Based on the app by Tirthankar Mandal, as credited in the repository.',
       source: 'https://github.com/AnkanMan/ASCENT_T2',
