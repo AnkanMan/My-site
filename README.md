@@ -1,5 +1,7 @@
 # A Curious Mind — notes by Ankan Man
 
+**Live website: https://ankanman.github.io/My-site/**
+
 A personal notebook on the web: physics, paintings, poems, code, apps, and AI/ML. The v3 notebook design was approved on 12 December 2026. The homepage is light and personal; each interest has its own page.
 
 ## Pages
@@ -42,7 +44,7 @@ Generated output is disposable. Make edits in the source files, then rerun the p
 
 ## Host on GitHub Pages
 
-The selected repository is [AnkanMan/My-site](https://github.com/AnkanMan/My-site), branch `main`. Upload and publication were authorized on 12 December 2026. See `DEVLOG.md` for the latest verified deployment state. The standard project URL after successful Pages deployment is `https://ankanman.github.io/My-site/`. The instructions below also describe how to republish or migrate the site.
+The selected repository is [AnkanMan/My-site](https://github.com/AnkanMan/My-site), branch `main`. Upload and publication were authorized on 12 December 2026. See `DEVLOG.md` for the latest verified deployment state. The site is published at `https://ankanman.github.io/My-site/`; deployment and live-browser checks passed on 12 December 2026. The instructions below also describe how to republish or migrate the site.
 
 ### Simple: upload the prepared static files
 
@@ -66,7 +68,7 @@ You do not need to upload the large research notebooks or MP4s for hosting. In *
 
 The workflow follows [GitHub’s custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages). Relative asset and player paths support both username sites and repository subpaths. A custom domain can be configured later after choosing the destination.
 
-This environment’s `.git/` contains no repository metadata. Uploads use the connected GitHub tools rather than a local Git checkout. Repository files are maintained on `main`; the workflow publishes only `_site/`. Enable **Settings → Pages → Source: GitHub Actions** for this workflow. The repository was made public by the owner on 12 December 2026. Pages must be enabled with GitHub Actions as the publishing source.
+This environment’s `.git/` contains no repository metadata. Uploads use the connected GitHub tools rather than a local Git checkout. Repository files are maintained on `main`; the workflow publishes only `_site/`. **Settings → Pages → Source: GitHub Actions** is configured and publishing works. The repository was made public by the owner on 12 December 2026.
 
 ## Update personal content
 
